@@ -1,5 +1,5 @@
 <p align="left">
-    <img src="images/reclaim-tooltray-icon.png" alt="RECLAIM Logo" width="200">
+    <img src="images/reclaim-logo.png" alt="RECLAIM Logo" width="200">
 </p>
 
 # RECLAIM
