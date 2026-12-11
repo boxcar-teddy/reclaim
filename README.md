@@ -63,13 +63,13 @@ RECLAIM does not terminate, suspend or restart applications. It does not indiscr
 
 | Setting | Default |
 |---|---:|
-| Memory utilization trigger | 85% |
-| Memory utilization target | 75% |
+| Memory utilization trigger | 75% |
+| Memory utilization target | 65% |
 | Sustained memory pressure | 30 seconds |
 | Minimum process inactivity | 5 minutes |
 | Minimum working set size | 100 MB |
 | Per-process optimization cooldown | 15 minutes |
-| Optimization cycle cooldown | 60 seconds |
+| Optimization cycle cooldown | 5 minutes |
 | Automatic Windows startup | Enabled |
 | Foreground application protection | Enabled |
 | Critical process protection | Enabled |
